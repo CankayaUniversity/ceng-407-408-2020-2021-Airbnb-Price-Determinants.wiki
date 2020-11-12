@@ -1,6 +1,6 @@
 #### **Advisor**
   
-* Dr. Instructor ROYA CHOUPANI
+* Dr. Instructor Roya CHOUPANI
 
 
 ##### **Team Members**
