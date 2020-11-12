@@ -1,4 +1,8 @@
-**Team members:**
+**Advisor**
+  
+  Dr. Instructor ROYA CHOUPANI
+
+**Team Members**
 
 * 201512019 _Rana Gürcü DELİÖMEROĞLU_
 
