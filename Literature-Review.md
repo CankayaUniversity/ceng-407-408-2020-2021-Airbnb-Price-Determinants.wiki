@@ -1,3 +1,3 @@
-
+[Literature Review Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR_407%20(2).pdf)
 
 
