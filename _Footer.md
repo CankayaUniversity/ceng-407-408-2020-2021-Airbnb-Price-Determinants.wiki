@@ -1,0 +1,1 @@
+[**deneme**](Price_determinants_of_Airbnb_listings_Ev.pdf)
