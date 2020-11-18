@@ -1,3 +1,3 @@
 # Project Work Plan
-![](https://user-images.githubusercontent.com/63521626/97600936-a682e480-1a1a-11eb-8921-40e74f817ca2.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Ceng407_pwp.PNG)
 
