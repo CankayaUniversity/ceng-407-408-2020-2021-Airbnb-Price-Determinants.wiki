@@ -12,27 +12,27 @@
       There are many factors for pricing policy. When we look at the literature studies on this subject, different effects of the factors on pricing policies are observed. For example, some factors have a great effect on price determination, while some do not have a positive or negative effect. Some are still up for debate. 
       The aim of this project is to develop a necessary subsidiary platform for Airbnb that can help with the difficulties that arise in the price determination policy mentioned above. Therefore, this platform can be easily used by Airbnb hosts.
 
-## 1.3	Glossary 
-
-Host	People sharing their homes on the Airbnb platform
-MSSQL	Microsoft SQL Server
-PHP	 Hypertext Preprocessor
+## 1.3	Glossary
+| Name  | Description |
+| ------------- | ------------- | 
+| Host | People sharing their homes on the Airbnb platform |
+| MSSQL | Microsoft SQL Server |
+| Php | Hypertext Preprocessor |
 
 ## 1.4  References
 
- [1] IEEE Recommended Practice for Software Design Descriptions.
- [2] IEEE Recommended Practice for Software Requirements Specifications.
- [3] IEEE Standard for Software Project Management Plans
+* [1] IEEE Recommended Practice for Software Design Descriptions.
+* [2] IEEE Recommended Practice for Software Requirements Specifications.
+* [3] IEEE Standard for Software Project Management Plans
 
 ## 1.5  Overview of the Document
-
-	This document is arranged according to the IEEE Recommended Practice for Software Requirements Specifications [2]. 
+This document is arranged according to the IEEE Recommended Practice for Software Requirements Specifications [2]. 
 Second part contains a general description of the project. Also, product perspective, user characteristic, constraints, assumptions and dependencies, and apportioning of requirements sections are included. 
 In the third part, there are external interface requirements, functional requirements, performance requirements, software system attributes and design constraints.
 
-# 2.OVERALL DESCRIPTION
 
-     In this section, the main factors and requirements affecting the project will be described. In order to understand these requirements easily, this section of the SRS will provide the necessary background. More detailed definitions will be included in the third section of the SRS.
+# 2.OVERALL DESCRIPTION
+ In this section, the main factors and requirements affecting the project will be described. In order to understand these requirements easily, this section of the SRS will provide the necessary background. More detailed definitions will be included in the third section of the SRS.
 
 ## 2.1 Product Perspective
 
@@ -47,22 +47,24 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 
 ### 2.2.1 Host
 
-•This type of user is the person who will benefit from the platform.
-•Host will be able to filter according to the price determination features on the platform.
-•Host will be able to do price research in accordance with price determination features.
-•Host will be able to get the most optimized Airbnb price.
+* This type of user is the person who will benefit from the platform.
+* Host will be able to filter according to the price determination features on the platform.
+* Host will be able to do price research in accordance with price determination features.
+* Host will be able to get the most optimized Airbnb price.
 
 ### 2.2.2 Admin
 
 * Admin will be able to enter price determination features on the platform.
-* 
-* 
+* Admin will be able to access the database.
+* The admin user type will be able to change the interface of the platform.
+
+
 
 ## 2.3	Constraints
-* 
-* 
-* 
-* 
+* There are two types of users on the platform, host and admin. Host is the person who can use this platform and admin is the person who can manage the platform.
+* The types of housing where this platform can be used are detached house, apartment or just a room. When the single room option is selected among the housing types, the issue of whether it can be shared or not is limited.
+* There are also restrictions on price determination, which will be determined by the following features. Distance to supermarket, shopping mall, city center, transportation vehicles, hospital.
+
 
 ## 2.4	Assumptions and Dependencies
 
@@ -76,22 +78,22 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 
 ## 3.1	External Interfaces
 
-##     3.1.1  User Interfaces
+### 3.1.1  User Interfaces
 This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, Host who is the first user, can select the room type, if it is a home-type room, it can also select the room type, add the distance information to the hospital / public transport / supermarket / city center, and finally can see the estimated house rental price. Admins who are the second user can edit the system.
-##  3.1.2  Hardware Interfaces 
+### 3.1.2  Hardware Interfaces 
 Computer to be used for this system should be on minimum 32 bit based. Also, this system is usable for all operating systems.	
-## 3.1.3  Software Interfaces 
+### 3.1.3  Software Interfaces 
 The computer to be used for this system must contain Anaconda for Python and MSSQL.	
-## ## 3.1.4  Communication Interfaces 
+### 3.1.4  Communication Interfaces 
 Internet connection is required to operate the system.	
 ## 3.2	Functional Requirements
-## 3.2.1 Profile Management Use Case
+### 3.2.1 Profile Management Use Case
 
 **Use Case:**
-* 
-* 
-* 
-* 
+* Start 
+* Login as Admin
+* Edit
+* Exit
 
 **Diagram:**
 
@@ -102,37 +104,37 @@ Internet connection is required to operate the system.
 The Profile Management Diagram (Figure 1) describes the basic operations for Host and Admin that they will use in the system. It uses common Exit operation as Host and Admin. Host can enter the system without Login but Admin should Login system with her/him passwords. Also, Admin has Edit authority.
 
 **Initial Step-by-Step Description:**
-•	Host can enter system without Login.
-•	Admin should login the sytstem with their own password.
-•	Admin and Host can exit the system unconditionally.
+* Host can enter system without Login.
+* Admin should login the sytstem with their own password.
+* Admin and Host can exit the system unconditionally.
 
 
 ## 3.2.2	Host Use Case
 **Use Case:**
-•	Select house type
-•	Select room type
-•	Add public transport information
-•	Add süpermarket information
-•	Add hospital information
-•	Add city center information
-•	See price
+* Select house type
+* Select room type
+* Add public transport information
+* Add süpermarket information
+* Add hospital information
+* Add city center information
+* See price
 
 **Diagram:**
  
-			Figure 2 Host Use Case
 
-Brief Description:
+
+**Brief Description:**
 The Host Use Case Diagram (Figure 2) explains the operations that hosts can do. Hosts should add the distance information to public transportation / hospital / supermarket / city center to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room.
 
 
 
 ## Initial Step-by-Step Description:
-•	Host should select their house type.
-•	If Host selects the room, They should choose their room type.
-•	Host should add information of distance to puclic transport.
-•	Host should add information of distance to hospital.
-•	Host should add information of distance to süpermarket.
-•	Host should add information of distance to city center. After add these information and select house type, They can see their estimated house rent price
+* Host should select their house type.
+* If Host selects the room, They should choose their room type.
+* Host should add information of distance to puclic transport.
+* Host should add information of distance to hospital.
+* Host should add information of distance to süpermarket.
+* Host should add information of distance to city center. After add these information and select house type, They can see their estimated house rent price
 
 
 ## 3.3	Performance Requirements
@@ -143,26 +145,27 @@ In addition to the Constraints section, This platform can be used by all web bro
 
 
 ## 3.5  Software System Attributes
-    3.5.1 Portability
+## 3.5.1 Portability
 Data for this web application will be pulled from Airbnb via Python. The Anaconda resource containing IDEs that will allow us to easily develop Python will be used. Also, PHP and MSSQL will be used for the web development part.    
 
 ## 3.5.2 Maintainability
 Since Airbnb is a platform that is constantly open to new data entry, the data that this application will use is updated depending on the data on Airbnb. There will be no change in the interface of the platform that will fundamentally affect the flow of the project, but the data used for price determination in the background should constantly change.
- ## 3.5.3 Usability
+## 3.5.3 Usability
 When using this application, the host should enter criteria such as distance to public transportation, distance to the city center, distance to the hospital, distance to the supermarket and home type to determine the price of the house. In addition, if the house type is a single room, it should also specify the criteria for shared or non-shared.
 
 ##  3.5.4 Adaptability
 This platform works in integration with data on Airbnb. Therefore, as data on Airnbnb may change over time, the prices set by the platform may change accordingly.
 
 ## 3.5.5 Scalability
-	The criteria used by the system for the price determinant are sufficient for now, but these criteria can be increased according to the demands of the users.
+The criteria used by the system for the price determinant are sufficient for now, but these criteria can be increased according to the demands of the users.
 
 # 4.REFERANCES
 ***
 
-[1] Yuanhang Luo (royluo), Xuanyu Zhou (xuanyu98), Yulian Zhou (zhouyl). Predicting Airbnb Listing Price Across Different Cities. December 14, 2019
-[2] https://www.php.net/
-[3] https://www.microsoft.com/tr-tr/sql-server/sql-server-2019
+* [1] Yuanhang Luo (royluo), Xuanyu Zhou (xuanyu98), Yulian Zhou (zhouyl). Predicting Airbnb Listing Price Across Different Cities. December 14, 2019
+* [2] https://www.php.net/
+* [3] https://www.microsoft.com/tr-tr/sql-server/sql-server-2019
+* [4] https://www.draw.io
 
 
 ----
