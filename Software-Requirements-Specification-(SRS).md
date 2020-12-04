@@ -97,11 +97,12 @@ Internet connection is required to operate the system.
 
 **Diagram:**
 
+![Figure 1 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
  
-		Figure 1 Profile Management Use Case
+		
 
 **Brief Description:**
-The Profile Management Diagram (Figure 1) describes the basic operations for Host and Admin that they will use in the system. It uses common Exit operation as Host and Admin. Host can enter the system without Login but Admin should Login system with her/him passwords. Also, Admin has Edit authority.
+The Profile Management Diagram describes the basic operations for Host and Admin that they will use in the system. It uses common Exit operation as Host and Admin. Host can enter the system without Login but Admin should Login system with her/him passwords. Also, Admin has Edit authority.
 
 **Initial Step-by-Step Description:**
 * Host can enter system without Login.
@@ -121,10 +122,10 @@ The Profile Management Diagram (Figure 1) describes the basic operations for Hos
 
 **Diagram:**
  
-
+![Figure 2 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(10).jpg?raw=true)
 
 **Brief Description:**
-The Host Use Case Diagram (Figure 2) explains the operations that hosts can do. Hosts should add the distance information to public transportation / hospital / supermarket / city center to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room.
+The Host Use Case Diagram explains the operations that hosts can do. Hosts should add the distance information to public transportation / hospital / supermarket / city center to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room.
 
 
 
