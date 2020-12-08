@@ -115,7 +115,7 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 * Select house type
 * Select room type
 * Add public transport information
-* Add süpermarket information
+* Add supermarket information
 * Add hospital information
 * Add city center information
 * See price
@@ -160,7 +160,7 @@ This platform works in integration with data on Airbnb. Therefore, as data on Ai
 ## 3.5.5 Scalability
 The criteria used by the system for the price determinant are sufficient for now, but these criteria can be increased according to the demands of the users.
 
-# 4.REFERANCES
+# 4.REFERENCES
 ***
 
 * [1] Yuanhang Luo (royluo), Xuanyu Zhou (xuanyu98), Yulian Zhou (zhouyl). Predicting Airbnb Listing Price Across Different Cities. December 14, 2019
