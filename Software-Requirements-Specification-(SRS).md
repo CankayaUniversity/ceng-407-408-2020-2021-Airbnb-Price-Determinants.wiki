@@ -88,7 +88,7 @@ The computer to be used for this system must contain Anaconda for Python and MSS
 Internet connection is required to operate the system.	
 ## 3.2	Functional Requirements
 
-![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
+![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Figure1_system_flow_diagram.png)
 
 The system flow diagram of the machine learning model that will work for price determination on this platform is as in Figure 1. Accordingly, data from Airbnb is primarily divided into train and test. It then uses the data reserved for training to develop the model. Test data are used to observe the prediction performance of this model. The model can be used if it gives satisfactory estimates, and if it does not, the model should be developed again.
 ### 3.2.1 Profile Management Use Case
