@@ -87,6 +87,10 @@ The computer to be used for this system must contain Anaconda for Python and MSS
 ### 3.1.4  Communication Interfaces 
 Internet connection is required to operate the system.	
 ## 3.2	Functional Requirements
+
+![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
+
+The system flow diagram of the machine learning model that will work for price determination on this platform is as in Figure 1. Accordingly, data from Airbnb is primarily divided into train and test. It then uses the data reserved for training to develop the model. Test data are used to observe the prediction performance of this model. The model can be used if it gives satisfactory estimates, and if it does not, the model should be developed again.
 ### 3.2.1 Profile Management Use Case
 
 **Use Case:**
@@ -97,7 +101,7 @@ Internet connection is required to operate the system.
 
 **Diagram:**
 
-![Figure 1 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
+![Figure 2 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
  
 		
 
@@ -114,28 +118,30 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 **Use Case:**
 * Select house type
 * Select room type
-* Add public transport information
-* Add supermarket information
-* Add hospital information
-* Add city center information
+* Enter public transport information
+* Enter supermarket information
+* Enter hospital information
+* Enter city center information
 * See price
 
 **Diagram:**
  
-![Figure 2 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(10).jpg?raw=true)
+![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(10).jpg?raw=true)
 
 **Brief Description:**
-The Host Use Case Diagram explains the operations that hosts can do. Hosts should add the distance information to public transportation / hospital / supermarket / city center to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room.
+The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser.  Hosts should add the distance information to public transportation / hospital / supermarket / city center to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
+
+According to the researches in the literature, Airbnb price determinants vary considerably according to many situations. However, the information entered by the host in the use case for this platform is chosen in this way especially because it is the basic price determination criteria that can fit many situations.
 
 
 
 ## Initial Step-by-Step Description:
 * Host should select their house type.
 * If Host selects the room, They should choose their room type.
-* Host should add information of distance to puclic transport.
-* Host should add information of distance to hospital.
-* Host should add information of distance to süpermarket.
-* Host should add information of distance to city center. After add these information and select house type, They can see their estimated house rent price
+* Host should enter information of distance to puclic transport.
+* Host should enter information of distance to hospital.
+* Host should enter information of distance to süpermarket.
+* Host should enter information of distance to city center. After enter these information and select house type, They can see their estimated house rent price value.
 
 
 ## 3.3	Performance Requirements
