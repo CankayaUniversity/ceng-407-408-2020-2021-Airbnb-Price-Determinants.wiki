@@ -22,9 +22,10 @@ Throughout this article, we analyzed the previous projects that have been worked
 
 # 2.Related Work
  In December 2018, V. Raul Perez-Sanchez and his team published an article about this subject. In their paper, they adopt a hedonic price model that is often used in market studies of heterogeneous goods. Their method is used for determining and quantifying the relation between Airbnb accommodation attributes and price. To estimate how these properties affect the price, the model is estimated using ordinary least squares-OLS, which adopts the known method of consecutive steps to select variables [1].
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-1.png)
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-2.png)
 
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-1.png)
+
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-2.png)
 
 QRM allows modeling different conditional quantities of the dependent variable by overcoming the limitations of OLS models.
 QRM can be defined using a multiple linear regression model:
@@ -41,6 +42,7 @@ QRM can be defined using a multiple linear regression model:
 Studies based on the hedonic regression model in 2019 examined pricing determinants from an algorithmic perspective.
 For Airbnb pricing studies, researchers have examined past studies and defined some explanatory variables. The researchers used the semilogarithmic hedonic price model to observe the effect of these explanatory variables on the price [2].
 The hedonic price model was improved by Rosen (1974) to measure the marginal effects of the properties of a product on the price. The function is defined below:
+
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/figure.png)
 
 
