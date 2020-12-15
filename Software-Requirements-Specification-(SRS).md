@@ -63,7 +63,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 ## 2.3	Constraints
 * There are two types of users on the platform, host, and admin. The host is the person who can use this platform and the admin is the person who can manage the platform.
 * The types of housing where this platform can be used are detached houses, apartments, or just a room. When the single room option is selected among the housing types, the issue of whether it can be shared or not is limited.
-* There are also restrictions on price determination, which will be determined by the following features. Distance to the supermarket, shopping mall, city center, transportation vehicles, hospital.
+* There are also restrictions on price determination, which will be determined by the following features. Distance to the supermarket, shopping mall, city center, vehicles, hospital.
 
 
 ## 2.4	Assumptions and Dependencies
@@ -79,7 +79,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 ## 3.1	External Interfaces
 
 ### 3.1.1  User Interfaces
-This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the room type, if it is a home-type room, it can also select the room type, add the distance information to the hospital / public transport / supermarket / city center, and finally can see the estimated house rental price. Admins who are the second user can edit the system.
+This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the room type, if it is a home-type room, it can also select the room type, add the distance information to the hospital / public transport/supermarket/city center, and finally can see the estimated house rental price. Admins who are the second user can edit the system.
 ### 3.1.2  Hardware Interfaces 
 The computer to be used for this system should be on a minimum 32 bit based. Also, this system is usable for all operating systems.	
 ### 3.1.3  Software Interfaces 
@@ -130,22 +130,28 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 
 **Diagram:**
  
-![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS_UC2.png)
+![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS_HostUC.png)
 
 **Brief Description:**
-The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser.  Hosts should add the distance information to public transportation /hospital /supermarket /city center /pharmacies /shopping mall /restaurants /touristic place to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
+The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser. Hosts should add information about public transportation/hospital/supermarket/city center/pharmacies/shopping mall /restaurants /touristic attractions to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
 
 According to the researches in the literature, Airbnb price determinants vary considerably according to many situations. However, the information entered by the host in the use case for this platform is chosen in this way especially because it is the basic price determination criteria that can fit many situations.
 
 
 
 ## Initial Step-by-Step Description:
-* Host should select their house type.
-* If the Host selects the room, They should choose their room type.
-* Host should enter the information of distance to public transport.
-* Host should enter the information of distance to the hospital.
-* Host should enter the information of distance to supermarket.
-* Host should enter the information of distance to the city center. After entering this information and select house type, They can see their estimated house rent price value.
+* Host should select their house type. There are three options for this, detached house, apartment, and room.
+* If the Host selects the room, They should choose their room type. The room which is selected can be a shared room or nonshared.
+* The Host should enter the information of distance to public transport. The host should enter an integer value for distance to bus or subway stops such as 200 mt.
+* The Host should enter the information of distance to the hospital. The host should enter an integer value for distance to any hospital such as 300 mt.
+* The Host should enter the information of distance to supermarket. The host should enter an integer value for distance to any supermarket such as 400 mt.
+* The Host should enter the information of distance to the city center. The host should enter an integer value for distance such as 500 mt.
+* The Host should enter the information of distance to the pharmacies. The host should enter an integer value for distance to pharmacies such as 200 mt.
+* The Host should enter the information of distance to the shopping mall. The host should enter an integer value for distance to the shopping mall such as 300 mt.
+* The Host should enter the information of distance to the restaurants. The host should enter an integer value for distance to a restaurant such as 100 mt.
+* The Host should enter the information of distance to the touristic attractions. The host should enter an integer value for distance to any toristic attraction such as 50 mt.
+*After entering this information and select house type, They can see their estimated house rent price value.
+
 
 
 ## 3.3	Performance Requirements
@@ -162,7 +168,7 @@ Data for this web application will be pulled from Airbnb via Python. The Anacond
 ## 3.5.2 Maintainability
 Since Airbnb is a platform that is constantly open to new data entry, the data that this application will use is updated depending on the data on Airbnb. There will be no change in the interface of the platform that will fundamentally affect the flow of the project, but the data used for price determination in the background should constantly change.
 ## 3.5.3 Usability
-When using this application, the host should enter criteria such as distance to public transportation, distance to the city center, distance to the hospital, distance to the supermarket, and home type to determine the price of the house. In addition, if the house type is a single room, it should also specify the criteria for shared or non-shared.
+When using this application, the host should enter criteria such as distance to public transportation, distance to the city center, distance to the hospital, distance to the supermarket, and home type to determine the price of the house. Besides, if the house type is a single room, it should also specify the criteria for shared or non-shared.
 
 ##  3.5.4 Adaptability
 This platform works in integration with data on Airbnb. Therefore, as data on Airbnb may change over time, the prices set by the platform may change accordingly.
