@@ -144,7 +144,7 @@ According to the researches in the literature, Airbnb price determinants vary co
 * If the Host selects the room, They should choose their room type.
 * Host should enter the information of distance to public transport.
 * Host should enter the information of distance to the hospital.
-* Host should enter the information of distance to süpermarket.
+* Host should enter the information of distance to supermarket.
 * Host should enter the information of distance to the city center. After entering this information and select house type, They can see their estimated house rent price value.
 
 
