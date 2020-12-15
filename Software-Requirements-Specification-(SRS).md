@@ -130,7 +130,7 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 
 **Diagram:**
  
-![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS%20Diagram%202.png)
+![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS_UC2.png)
 
 **Brief Description:**
 The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser.  Hosts should add the distance information to public transportation /hospital /supermarket /city center /pharmacies /shopping mall /restaurants /touristic place to use the price determinant to the system. In addition to these, they should choose the House type and then choose the room type if it is a home-type room. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
