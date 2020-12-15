@@ -125,7 +125,7 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 * Enter pharmacies information
 * Enter restaurants information
 * Enter shopping mall information
-* Enter touristic places information  
+* Enter touristic attractions information  
 * See price
 
 **Diagram:**
@@ -150,7 +150,7 @@ According to the researches in the literature, Airbnb price determinants vary co
 * The Host should enter the information of distance to the shopping mall. The host should enter an integer value for distance to the shopping mall such as 300 mt.
 * The Host should enter the information of distance to the restaurants. The host should enter an integer value for distance to a restaurant such as 100 mt.
 * The Host should enter the information of distance to the touristic attractions. The host should enter an integer value for distance to any toristic attraction such as 50 mt.
-*After entering this information and select house type, They can see their estimated house rent price value.
+* After entering this information and select house type, They can see their estimated house rent price value.
 
 
 
