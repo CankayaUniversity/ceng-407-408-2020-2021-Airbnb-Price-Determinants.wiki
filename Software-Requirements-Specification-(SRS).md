@@ -15,7 +15,7 @@
 ## 1.3	Glossary
 | Name  | Description |
 | ------------- | ------------- | 
-| Host | People sharing their homes on the Airbnb platform |
+| Host | People sharing their home on the Airbnb platform |
 | MSSQL | Microsoft SQL Server |
 | Php | Hypertext Preprocessor |
 
