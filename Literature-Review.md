@@ -45,7 +45,7 @@ As a result of the application of this model, it has been observed that the scal
 # 3.Dataset and Features
 
 
-## 3.1.Dataset
+## 3.1 Dataset
  
  
  A dataset is a collection of data. In the case of tabular data, a dataset corresponds to one or more database tables. Each column has a certain variable and each row has a specific record. We chose to use Kaggle datasets [referans] for Airbnb listings in Istanbul. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment. The Istanbul dataset contains a total of 15495 listings. We split the dataset into train: test with a ratio of 7:3 for the dataset. Our dataset contains 16 columns.
