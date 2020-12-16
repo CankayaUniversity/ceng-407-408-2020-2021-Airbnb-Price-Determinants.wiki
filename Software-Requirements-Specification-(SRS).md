@@ -180,9 +180,12 @@ The criteria used by the system for the price determinant are sufficient for now
 ***
 
 * [1] Yuanhang Luo (royluo), Xuanyu Zhou (xuanyu98), Yulian Zhou (zhouyl). Predicting Airbnb Listing Price Across Different Cities. December 14, 2019
-* [2] https://www.php.net/
-* [3] https://www.microsoft.com/tr-tr/sql-server/sql-server-2019
-* [4] https://www.draw.io
+* [2] IEEE Recommended Practice for Software Design Descriptions
+* [3] IEEE Recommended Practice for Software Requirements Specifications
+* [4] IEEE Standard for Software Project Management Plans
+* [5] https://www.php.net/
+* [6] https://www.microsoft.com/tr-tr/sql-server/sql-server-2019
+* [7] https://www.draw.io
 
 
 ----
