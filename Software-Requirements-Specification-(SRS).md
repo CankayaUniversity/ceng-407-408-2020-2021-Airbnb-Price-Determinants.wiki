@@ -19,13 +19,7 @@
 | MSSQL | Microsoft SQL Server |
 | Php | Hypertext Preprocessor |
 
-## 1.4  References
-
-* [1] IEEE Recommended Practice for Software Design Descriptions.
-* [2] IEEE Recommended Practice for Software Requirements Specifications.
-* [3] IEEE Standard for Software Project Management Plans
-
-## 1.5  Overview of the Document
+## 1.4  Overview of the Document
 This document is arranged according to the IEEE Recommended Practice for Software Requirements Specifications [2]. 
 The second part contains a general description of the project. Also, product perspective, the user characteristic, constraints, assumptions and dependencies, and apportioning of requirements sections are included. 
 In the third part, there are external interface requirements, functional requirements, performance requirements, software system attributes, and design constraints.
