@@ -79,7 +79,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 ## 3.1	External Interfaces
 
 ### 3.1.1  User Interfaces
-This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the room type, if it is a home-type room, it can also select the room type, add the distance information to the hospital / public transport/supermarket/city center, and finally can see the estimated house rental price. Admins who are the second user can edit the system.
+This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the room type, if it is a home-type room, it can also select the room type, add the distance information to the hospital / public transport/ supermarket/ city center/ pharmacies/ shopping mall / restaurants / touristic attractions, and finally can see the estimated house rental price. Admins who are the second user can edit the system.
 ### 3.1.2  Hardware Interfaces 
 The computer to be used for this system should be on a minimum 32 bit based. Also, this system is usable for all operating systems.	
 ### 3.1.3  Software Interfaces 
