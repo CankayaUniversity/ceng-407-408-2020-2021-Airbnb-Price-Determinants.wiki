@@ -19,6 +19,7 @@
 | MSSQL | Microsoft SQL Server |
 | Php | Hypertext Preprocessor |
 
+
 ## 1.4  Overview of the Document
 This document is arranged according to the IEEE Recommended Practice for Software Requirements Specifications [2]. 
 The second part contains a general description of the project. Also, product perspective, the user characteristic, constraints, assumptions and dependencies, and apportioning of requirements sections are included. 
@@ -57,7 +58,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 ## 2.3	Constraints
 * There are two types of users on the platform, host, and admin. The host is the person who can use this platform and the admin is the person who can manage the platform.
 * The types of housing where this platform can be used are detached houses, apartments, or just a room. When the single room option is selected among the housing types, the issue of whether it can be shared or not is limited.
-* There are also restrictions on price determination, which will be determined by the following features. Distance to the supermarket, shopping mall, city center, vehicles, hospital.
+* There are also restrictions on price determination, which will be determined by the following features. Distance to the supermarket, shopping mall, restaurants, city center, public transportation, touristic attractions, pharmacies, hospital.
 
 
 ## 2.4	Assumptions and Dependencies
