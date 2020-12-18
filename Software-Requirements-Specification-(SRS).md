@@ -57,7 +57,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 
 ## 2.3	Constraints
 * There are two types of users on the platform, host, and admin. The host is the person who can use this platform and the admin is the person who can manage the platform.
-* The types of housing where this platform can be used are detached houses, apartments, or just a room. When the single room option is selected among the housing types, the issue of whether it can be shared or not is limited.
+* The types of housing where this platform can be used are entire house, entire apartment, or just a room. When the single room option is selected among the housing types, the issue of whether it can be shared or private.
 * There are also restrictions on price determination, Restrictions are information of neighborhood, the number of bathrooms and bedrooms, and extra features in the house.
 
 
@@ -74,7 +74,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 ## 3.1	External Interfaces
 
 ### 3.1.1  User Interfaces
-This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the house type such as a detached house, apartment, or room, if house-type is room, can also select the room type. Besides these, The Host can select the neighborhood in which the house is in, the number of bathrooms and bedrooms, and extra features in the house. Admins who are the second user can edit the system.
+This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the house type such as a entire house, entire apartment, or room, if house-type is room, can also select the room type. Besides these, The Host can select the neighborhood in which the house is in, the number of bathrooms and bedrooms, and extra features in the house. Admins who are the second user can edit the system.
 ### 3.1.2  Hardware Interfaces 
 The computer to be used for this system should be on a minimum 32 bit based. Also, this system is usable for all operating systems.	
 ### 3.1.3  Software Interfaces 
@@ -90,7 +90,6 @@ The system flow diagram of the machine learning model that will work for price d
 
 **Use Case:**
 * Start 
-* Login as Admin
 * Edit
 * Exit
 
@@ -101,11 +100,12 @@ The system flow diagram of the machine learning model that will work for price d
 		
 
 **Brief Description:**
-The Profile Management Diagram describes the basic operations for Host and Admin that they will use in the system. It uses common Exit operation as Host and Admin. The host can enter the system without Login but Admin should log in system with her/him passwords. Also, Admin has Edit authority.
+The Profile Management Diagram describes the basic operations for Host and Admin that they will use in the system. It uses common Exit operation as Host and Admin. The host and admin can enter the system without Login. Also, Admin has Edit authority.
 
 **Initial Step-by-Step Description:**
 * Host can enter the system without Login.
-* Admin should log in to the system with their own password.
+* Admin can enter the system without Login.
+* Admin can edit the system.
 * Admin and Host can exit the system unconditionally.
 
 
@@ -125,19 +125,19 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 ![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SrsHostUCD.png)
 
 **Brief Description:**
-The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser. Hosts should select the house type, room type, neighborhood, number of bathrooms, number of bedrooms, and extra features to get an estimate of the price on my site.  These selecting operations in the system start with the house type. After selecting the house type, if it is a room, the room type should also be selected. After the house type, the neighborhood where the house is located, the number of bathrooms and bedrooms in the house should be selected. Besides these, the host can select the extra features (eg tv, wifi, etc.) for his home. Extra features that can be selected for the house in this system will be determined later by the deep learning algorithm according to the data in the Airbnb Istanbul dataset. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
+The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser. Hosts should select the house type, room type, neighborhood, number of bathrooms, number of bedrooms, and extra features to get an estimate of the price on my site.  These selecting operations in the system start with the house type. After selecting the house type, if it is a room, the room type should also be selected. After the house type, the neighborhood where the house is located, the number of bathrooms and bedrooms in the house should be selected. Besides these, the host can select the extra features (eg tv, wifi, etc.) for his home. Extra features that can be selected for the house in this system will be determined later by the machine learning algorithm according to the data in the Airbnb Istanbul dataset. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
 
 According to the researches in the literature, Airbnb price determinants vary considerably according to many situations. However, the information entered by the host in the use case for this platform is chosen in this way especially because it is the basic price determination criteria that can fit many situations.
 
 
 
 ## Initial Step-by-Step Description:
-* Host should select their house type. There are three options for this, detached house, apartment, and room.
-* If the Host selects the room, They should choose their room type. The room which is selected can be a shared room or nonshared.
+* Host should select their house type. There are three options for this, entire house, entire apartment, and room.
+* If the Host selects the room, They should choose their room type. The room which is selected can be a shared room or private room.
 * The Host should select the neighborhood of the house. Options that are listed here will be include string values which are neighborhoods in İstanbul.
 * The Host should select the number of bathrooms in the house. Options that are listed will be integer values.
 * The Host should select the number of bedrooms in the house. Options that are listed will be integer values.
-* The Host should select the extra features for the house like tv, wifi, kitchen, etc. Options that are listed will be string values but these features are determined clearly after the dataset is examined by deep learning algorithms. 
+* The Host should select the extra features for the house like tv, wifi, kitchen, etc. Options that are listed will be string values but these features are determined clearly after the dataset is examined by machine learning algorithms. 
 * After selecting this information, They can see their estimated house rent price value.
 
 
