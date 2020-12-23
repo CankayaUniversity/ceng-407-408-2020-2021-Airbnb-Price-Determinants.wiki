@@ -31,6 +31,7 @@
 ## 1.4	Overview
 
    The overview of the Software Design Description document will be as follows:
+
  introduction, design explanations, necessary software and hardware architectures, interfaces and designs.
 
 
@@ -54,9 +55,11 @@
 ## 2.3  Constraints
 
    The restrictions for the system are as follows:
+
  There are two types of users. One of them, the host, will use this platform for price estimation and Admin is the person who develops and manages the 
  platform. Housing types are entire house, entire apartment or just one room. If there is only one room, it should be stated that this room will be 
  shared or non-shared. There are also restrictions on the features that determine the price. These features are selected as follows:
+
  Selecting number of bathrooms and bedrooms. In addition, the remaining features will be determined by the algorithm to be used according to the data 
  later.
 
@@ -73,7 +76,8 @@
 
    Airbnb Price Determinants platform has a data-based software architecture. Thanks to this database, users can take advantage of the platform and 
  access the value corresponding to the price up to date. The representation of the software architecture is as follows:
-**link**
+
+ ![Figure 1 System Flow Diagram](https://github.
 
 
 ## 3.2  Hardware Architecture
@@ -81,7 +85,7 @@
    A user layer, a server layer and a database layer will be needed for this platform because users need a user layer to access the platform, while a 
  server layer is required to use the platform. Also, a database will be required to keep the platform up to date.
    In short, although there is no restriction in the user-side, the access to the server-side is limited to the admin type user.
-**link**
+ ![Figure 1 System Flow Diagram](https://github.
 
 # 4.	SYSTEM INTERFACES
 
@@ -97,3 +101,12 @@
 
 
 # 5.	USER INTERFACE DESIGN
+ 
+  The interface perspective provides a visual design of the product to be created for designers, programmers and testers and provides a better understanding. The interface design presented in this part of the document is designed in accordance with the use cases and scenarios in the SRS document.
+
+
+# 5.1   Home Page
+
+  
+
+
