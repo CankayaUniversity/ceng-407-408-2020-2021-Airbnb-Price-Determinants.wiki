@@ -77,7 +77,8 @@
    Airbnb Price Determinants platform has a data-based software architecture. Thanks to this database, users can take advantage of the platform and 
  access the value corresponding to the price up to date. The representation of the software architecture is as follows:
 
- ![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/upload/main)
+
+![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/software_arch_figure.png)
 
 
 ## 3.2  Hardware Architecture
@@ -85,6 +86,7 @@
    A user layer, a server layer and a database layer will be needed for this platform because users need a user layer to access the platform, while a 
  server layer is required to use the platform. Also, a database will be required to keep the platform up to date.
    In short, although there is no restriction in the user-side, the access to the server-side is limited to the admin type user.
+
 
  ![Figure 2 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/hardware_arch_figure.png)
 
