@@ -80,7 +80,7 @@
 
 ![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/software_arch_figure.png)
 
-Figure 1: Software Architecture of Platform
+Figure 1. Software Architecture of Platform
 
 
 ## 3.2  Hardware Architecture
@@ -92,7 +92,7 @@ Figure 1: Software Architecture of Platform
 
  ![Figure 2 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/hardware_arch_figure.png)
 
- Figure 2: Hardware Architecture of Platform
+ Figure 2. Hardware Architecture of Platform
 
 
 # 4.	SYSTEM INTERFACES
