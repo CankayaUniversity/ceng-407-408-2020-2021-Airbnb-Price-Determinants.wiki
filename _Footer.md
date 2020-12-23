@@ -1,14 +1,19 @@
 # 1.	INTRODUCTION
 
-     This Software Design Description (SDD) document contains detailed information about how the software of the project should be created and the design plan. In this context, the Software Design Description document will be supported with graphical models, diagrams and architectures with necessary explanations.
+   This Software Design Description (SDD) document contains detailed information about how the software of the project should be created and the design
+ plan. In this context, the Software Design Description document will be supported with graphical models, diagrams and architectures with necessary
+ explanations.
    
 ## 1.1	Purpose
 
-     The purpose of the Software Design Description document is to make the explanations of the steps to design the software required for a system and the details such as what will be built and how to design these steps.
+   The purpose of the Software Design Description document is to make the explanations of the steps to design the software required for a system and
+ the details such as what will be built and how to design these steps.
 
 ## 1.2	Scope
 
-     The scope of the Software Design Description document is system oriented. It allows the information and documents required for this system to be gathered, edited and changed when necessary. In short, it helps to create the basics of the software to be developed before the system becomes a product with explanations and visuals.
+   The scope of the Software Design Description document is system oriented. It allows the information and documents required for this system to be
+ gathered, edited and changed when necessary. In short, it helps to create the basics of the software to be developed before the system becomes a product
+ with explanations and visuals.
 
 ## 1.3	Definitions, Abbreviations, Acronyms
 
@@ -18,11 +23,95 @@
 
 ## 1.4	Overview
 
-       The overview of the Software Design Description document will be as follows: 
-introduction, design explanations, necessary software and hardware architectures, interfaces and designs.
+   The overview of the Software Design Description document will be as follows:
+ introduction, design explanations, necessary software and hardware architectures, interfaces and designs.
 
 
 # 2.	DESIGN CONSIDERATIONS
+
+   This section contains the terms and concepts required for design in the context of Software Design Description. Accordingly, this part of the document 
+ contains approaches, tools, assumptions, dependencies and restrictions.
+
+## 2.1	Approach
+
+   Our basic approach is to show in detail the patterns, structural styles, frame templates required for design.
+
+## 2.2	Tools Used
+
+   The data required for this web platform will be extracted from Airbnb's official site. This data will be processed with Python. Anaconda source will 
+ be used for this. In addition, PHP will be used for the web part and MSSQL will be used for the database.
+
+## 2.3  Constraints
+
+   The restrictions for the system are as follows:
+ There are two types of users. One of them, the host, will use this platform for price estimation and Admin is the person who develops and manages the 
+ platform. Housing types are entire house, entire apartment or just one room. If there is only one room, it should be stated that this room will be 
+ shared or non-shared. There are also restrictions on the features that determine the price. These features are selected as follows:
+ Selecting number of bathrooms and bedrooms. In addition, the remaining features will be determined by the algorithm to be used according to the data 
+ later.
+
+## 2.4  Assumptions and Dependencies
+
+   There is no need for a special login to use the platform. Users with basic software and hardware requirements can access and use this platform.
+
+
+# 3.	ARCHITECTURE
+
+## 3.1  Software Architecture 
+
+   Airbnb Price Determinants platform has a data-based software architecture. Thanks to this database, users can take advantage of the platform and 
+ access the value corresponding to the price up to date. The representation of the software architecture is as follows:
+**link**
+
+## 3.2  Hardware Architecture
+   
+   A user layer, a server layer and a database layer will be needed for this platform because users need a user layer to access the platform, while a 
+ server layer is required to use the platform. Also, a database will be required to keep the platform up to date.
+   In short, although there is no restriction in the user-side, the access to the server-side is limited to the admin type user.
+
+
+# 4.	SYSTEM INTERFACES
+
+## 4.1  Software Interfaces
+     
+     There is no need for a specially defined operating system for the computer to use this platform.
+
+## 4.2  Hardware Interfaces
+
+     There is no need for a specially defined system to run this platform. This platform can be easily run on any computer with basic requirements.
+
+
+# 5.	USER INTERFACE DESIGN
+
+
+
+
+
+
+
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
