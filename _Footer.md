@@ -20,9 +20,12 @@
 
 ## 1.3	Definitions, Abbreviations, Acronyms
 
-      | SDD  |   Software Design Description |
-      | SRS  |   Software Requirements Specification |
-      | Host |   People sharing their home on the Airbnb Platform |
+
+ | Name          | Description                             |
+ | ------------- | --------------------------------------- |
+ | SDD  | Software Design Description                      |
+ | SRS  | Software Requirements Specification              |
+ | Host | People sharing their home on the Airbnb Platform |
 
 
 ## 1.4	Overview
@@ -85,12 +88,12 @@
 
 ## 4.1  Software Interfaces
      
-     There is no need for a specially defined operating system for the computer to use this platform.
+   There is no need for a specially defined operating system for the computer to use this platform.
 
 
 ## 4.2  Hardware Interfaces
 
-     There is no need for a specially defined system to run this platform. This platform can be easily run on any computer with basic requirements.
+   There is no need for a specially defined system to run this platform. This platform can be easily run on any computer with basic requirements.
 
 
 # 5.	USER INTERFACE DESIGN
