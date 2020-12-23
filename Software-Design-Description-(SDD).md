@@ -94,6 +94,7 @@ Figure 1: Software Architecture of Platform
 
  Figure 2: Hardware Architecture of Platform
 
+
 # 4.	SYSTEM INTERFACES
 
 
