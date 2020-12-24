@@ -150,8 +150,6 @@ Figure 1. Software Architecture of Platform
 
  | Actor  |  Action    |                                                                                                  |
  | -------------       | -----------------------------------------------------------------------------------------------  |                                                   
- |        | Start      | Indicates access to the platform                                                                 |
- | -------------       | -----------------------------------------------------------------------------------------------  |
- | Admin  | Edit       | It is the act of performing operations such as the database of the platform and interface design |
- | -------------       | -----------------------------------------------------------------------------------------------  |
+ | Admin  | Start      | Indicates access to the platform                                                                 |
+ |        | Edit       | It is the act of performing operations such as the database of the platform and interface design |
  |        | Exit       | Indicates leaving the platform                                                                   |
