@@ -149,7 +149,7 @@ Figure 1. Software Architecture of Platform
 **Host:**  This type of user is people who share their homes on the Airbnb platform. Meanly, he/she is the owner.
 
  | Actor  |  Action    |                                                                                                  |
- | -------------       | -----------------------------------------------------------------------------------------------  |                                                   
+ | -------|----------- | -----------------------------------------------------------------------------------------------  |                                                   
  | Admin  | Start      | Indicates access to the platform                                                                 |
  |        | Edit       | It is the act of performing operations such as the database of the platform and interface design |
  |        | Exit       | Indicates leaving the platform                                                                   |
