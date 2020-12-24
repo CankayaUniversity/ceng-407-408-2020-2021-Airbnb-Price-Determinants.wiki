@@ -142,14 +142,40 @@ Figure 1. Software Architecture of Platform
 
 ## 6.1   Use Cases
 
-![Figure 7  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_profil_management_use_case.png)
+![Figure 8  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_profil_management_use_case.png)
 
 **Admin:** This type of user can develop and manage the platform. 
 
 **Host:**  This type of user is people who share their homes on the Airbnb platform. Meanly, he/she is the owner.
+
+_Table 1: Actions for Admin User Type_
 
  | Actor  |  Action    |                                                                                                  |
  | -------|----------- | -----------------------------------------------------------------------------------------------  |                                                   
  | Admin  | Start      | Indicates access to the platform                                                                 |
  |        | Edit       | It is the act of performing operations such as the database of the platform and interface design |
  |        | Exit       | Indicates leaving the platform                                                                   |
+
+
+_Table 2: Actions for Host User Type_
+
+ | Actor  |  Action    |                                                                                                  |
+ | -------|----------- | -----------------------------------------------------------------------------------------------  |                                                   
+ | Host   | Start      | Indicates access to the platform                                                                 |
+ |        | Exit       | Indicates leaving the platform                                                                   |
+
+![Figure 9  Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_host_use_case.png)
+
+_Table 3:  Explanation of Host Use Case _
+
+ | Actor  |  Action                    |                                                                                                  |
+ | -------|--------------------------- | -----------------------------------------------------------------------------------------------  |                                                   
+ | Host   | Select House Type          | There are two types of house types, entire house and entire apartment                            |
+ |        | Select Room Type           | There are two types of room types, shared and private                                            |
+ |        | Select Neighborhood        | It specifies the selection from the list of neighborhood according to the location of Airbnb     |                               
+ |        | Select Number of Bathrooms | Indicates the selection of the number of bathrooms in house types                                |
+ |        | Select Number of Bedrooms  | Indicates the selection of the number of bedrooms in house types                                 |
+ |        | Select Extra Features      | It is the selection of the criteria of the price determination features to be added according to |
+                                         the result of the model developed according to the data.                                                                    
+
+
