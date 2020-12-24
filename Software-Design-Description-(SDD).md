@@ -166,7 +166,7 @@ _Table 2: Actions for Host User Type_
 
 ![Figure 9  Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_host_use_case.png)
 
-_Table 3:  Explanation of Host Use Case _
+_Table 3:  Explanation of Host Use Case_
 
  | Actor  |  Action                    |                                                                                                  |
  | -------|--------------------------- | -----------------------------------------------------------------------------------------------  |                                                   
@@ -177,4 +177,20 @@ _Table 3:  Explanation of Host Use Case _
  |        | Select Number of Bedrooms  | Indicates the selection of the number of bedrooms in house types                                 |
  |        | Select Extra Features      | It is the selection of the criteria of the price determination features to be added according to the result of the model developed according to the data.|                                                                   
 
+## 6.2   Sequence Diagram
+
+  In this section, the actions that the host user can do are specified using the diagram. Accordingly, the host must first access the platform, then open the price determination page on the platform and select the features in the appropriate way. Finally, when you click the see price button, it should be able to access the estimated price. 
+
+![Figure 10   Sequence Diagram of Airbnb Price Determination Platform ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_sequence_diagram.png)
+
+# 7.	DATABASE DESIGN
+
+## 7.1   ER Diagram
+
+![Figure 11   ER Diagram ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/ER_diagram.png)
+
+# 8.	REFERENCES
+  [1] IEEE Recommended Practice for Software Design Descriptions.
+  [2] IEEE Recommended Practice for Software Requirements Specifications. 
+  [3] https://wireframe.cc 
 
