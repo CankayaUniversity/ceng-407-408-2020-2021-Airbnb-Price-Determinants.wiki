@@ -144,6 +144,14 @@ Figure 1. Software Architecture of Platform
 
 ![Figure 7  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_profil_management_use_case.png)
 
-**Admin: **This type of user can develop and manage the platform. 
-**Host:** This type of user is people who share their homes on the Airbnb platform. Meanly, he/she is the owner.
+**Admin:** This type of user can develop and manage the platform. 
 
+**Host:**  This type of user is people who share their homes on the Airbnb platform. Meanly, he/she is the owner.
+
+ | Actor  |  Action    |                                                                                                  |
+ | -------------       | -----------------------------------------------------------------------------------------------  |                                                   
+ |        | Start      | Indicates access to the platform                                                                 |
+ | -------------       | -----------------------------------------------------------------------------------------------  |
+ | Admin  | Edit       | It is the act of performing operations such as the database of the platform and interface design |
+ | -------------       | -----------------------------------------------------------------------------------------------  |
+ |        | Exit       | Indicates leaving the platform                                                                   |
