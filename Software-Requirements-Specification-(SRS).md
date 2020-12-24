@@ -85,6 +85,9 @@ Internet connection is required to operate the system.
 
 ![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Figure1_system_flow_diagram.png)
 
+Figure 1. System Flow Diagram
+
+
 The system flow diagram of the machine learning model that will work for price determination on this platform is as in Figure 1. Accordingly, data from Airbnb is primarily divided into train and test. It then uses the data reserved for training to develop the model. Test data are used to observe the prediction performance of this model. The model can be used if it gives satisfactory estimates, and if it does not, the model should be developed again.
 ### 3.2.1 Profile Management Use Case
 
@@ -96,6 +99,8 @@ The system flow diagram of the machine learning model that will work for price d
 **Diagram:**
 
 ![Figure 2 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
+
+Figure 2. Profile Management Use case 
  
 		
 
@@ -123,6 +128,9 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 **Diagram:**
  
 ![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SrsHostUCD.png)
+
+Figure 3. Host Use Case
+
 
 **Brief Description:**
 The Host Use Case Diagram explains the operations that hosts can do. First of all, the hosts should reach this created platform via any internet browser. Hosts should select the house type, room type, neighborhood, number of bathrooms, number of bedrooms, and extra features to get an estimate of the price on my site.  These selecting operations in the system start with the house type. After selecting the house type, if it is a room, the room type should also be selected. After the house type, the neighborhood where the house is located, the number of bathrooms and bedrooms in the house should be selected. Besides these, the host can select the extra features (eg tv, wifi, etc.) for his home. Extra features that can be selected for the house in this system will be determined later by the machine learning algorithm according to the data in the Airbnb Istanbul dataset. After entering this information, the host will see the price, which is a numerical value that the Airbnb pricing platform will give it.
