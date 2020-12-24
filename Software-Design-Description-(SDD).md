@@ -113,8 +113,37 @@ Figure 1. Software Architecture of Platform
   The interface perspective provides a visual design of the product to be created for designers, programmers and testers and provides a better understanding. The interface design presented in this part of the document is designed in accordance with the use cases and scenarios in the SRS document.
 
 
-# 5.1   Home Page
+## 5.1   Home Page
 
+![Figure 3 Home Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/home_page.png)
+
+## 5.2   About Us Page
+
+  When the Airbnb Price Determination platform is opened, this page is accessed when the _About Us_ button is clicked on the main page. 
+ 
+![Figure 4 About Us Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/about_us_page.png)
+
+## 5.3   Price Determination Page
+
+  When the Airbnb Price Determination platform is opened, this page is accessed when the _Price Determination_ button on the main page is clicked. 
+  On this page, there are features that will determine the price. The user must fill in these features according to the property to be placed on Airbnb. Features such as house type, room type, neighborhood, number of bathrooms and bedrooms are general price determination criteria for Airbnb. However, there will be additions according to the features that will appear as a result of the model to be used in the section specified as extra features. 
   
+![Figure 5  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/price_determination_first.png)
 
+![Figure 6  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/price_determination_second.png)
+
+## 5.4   Estimated Price
+
+  After the features on the Price Determination page are filled, the estimated price value will appear on this page by clicking the _See Price_ button. 
+
+ ![Figure 7 See The Price  ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/see_the_price.png)
+ 
+# 6.	PROCESS DESIGN
+
+## 6.1   Use Cases
+
+![Figure 7  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_profil_management_use_case.png)
+
+**Admin: **This type of user can develop and manage the platform. 
+**Host:** This type of user is people who share their homes on the Airbnb platform. Meanly, he/she is the owner.
 
