@@ -191,6 +191,8 @@ _Table 3:  Explanation of Host Use Case_
 
 # 8.	REFERENCES
   [1] IEEE Recommended Practice for Software Design Descriptions.
-  [2] IEEE Recommended Practice for Software Requirements Specifications. 
+
+  [2] IEEE Recommended Practice for Software Requirements Specifications.
+ 
   [3] https://wireframe.cc 
 
