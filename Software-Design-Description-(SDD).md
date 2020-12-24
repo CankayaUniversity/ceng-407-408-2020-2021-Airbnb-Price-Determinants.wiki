@@ -175,7 +175,6 @@ _Table 3:  Explanation of Host Use Case _
  |        | Select Neighborhood        | It specifies the selection from the list of neighborhood according to the location of Airbnb     |                               
  |        | Select Number of Bathrooms | Indicates the selection of the number of bathrooms in house types                                |
  |        | Select Number of Bedrooms  | Indicates the selection of the number of bedrooms in house types                                 |
- |        | Select Extra Features      | It is the selection of the criteria of the price determination features to be added according to |
-                                         the result of the model developed according to the data.                                                                    
+ |        | Select Extra Features      | It is the selection of the criteria of the price determination features to be added according to the result of the model developed according to the data.|                                                                   
 
 
