@@ -117,11 +117,15 @@ Figure 1. Software Architecture of Platform
 
 ![Figure 3 Home Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/home_page.png)
 
+ Figure 3. Home Page
+
 ## 5.2   About Us Page
 
   When the Airbnb Price Determination platform is opened, this page is accessed when the _About Us_ button is clicked on the main page. 
  
 ![Figure 4 About Us Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/about_us_page.png)
+
+ Figure 4. About Us Page
 
 ## 5.3   Price Determination Page
 
@@ -130,7 +134,11 @@ Figure 1. Software Architecture of Platform
   
 ![Figure 5  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/price_determination_first.png)
 
+ Figure 5. Price Determination Page
+
 ![Figure 6  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/price_determination_second.png)
+
+ Figure 6. Price Determination Page
 
 ## 5.4   Estimated Price
 
@@ -138,11 +146,15 @@ Figure 1. Software Architecture of Platform
 
  ![Figure 7 See The Price  ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/see_the_price.png)
  
+ Figure 7. See The Price
+
 # 6.	PROCESS DESIGN
 
 ## 6.1   Use Cases
 
 ![Figure 8  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_profil_management_use_case.png)
+
+ Figure 8. Profile Management Use Case
 
 **Admin:** This type of user can develop and manage the platform. 
 
@@ -166,6 +178,8 @@ _Table 2: Actions for Host User Type_
 
 ![Figure 9  Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_host_use_case.png)
 
+ Figure 9. Host Use Case
+
 _Table 3:  Explanation of Host Use Case_
 
  | Actor  |  Action                    |                                                                                                  |
@@ -183,11 +197,15 @@ _Table 3:  Explanation of Host Use Case_
 
 ![Figure 10   Sequence Diagram of Airbnb Price Determination Platform ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_sequence_diagram.png)
 
+ Figure 10. Sequence Diagram of Airbnb Price Determination Platform
+
 # 7.	DATABASE DESIGN
 
 ## 7.1   ER Diagram
 
 ![Figure 11   ER Diagram ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/ER_diagram.png)
+
+ Figure 11. ER Diagram
 
 # 8.	REFERENCES
   [1] IEEE Recommended Practice for Software Design Descriptions.
