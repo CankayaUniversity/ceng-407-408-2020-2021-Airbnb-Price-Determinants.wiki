@@ -74,7 +74,7 @@ Thanks to the regular meetings held every week with our team and our advisor, we
 ## 3.1	External Interfaces
 
 ### 3.1.1  User Interfaces
-This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the house type such as a entire house, entire apartment, or room, if house-type is room, can also select the room type. Besides these, The Host can select the neighborhood in which the house is in, the number of bathrooms and bedrooms, and extra features in the house. Admins who are the second user can edit the system.
+This system will be able to work actively on all platforms with python 3.6 installed. In the interface of this system, which has two types of users, the Host who is the first user, can select the house type such as an entire house, entire apartment, or room, if house-type is room, can also select the room type. Besides these, The Host can select the neighborhood in which the house is in, the number of bathrooms and bedrooms, and extra features in the house. Admins who are the second user can edit the system.
 ### 3.1.2  Hardware Interfaces 
 The computer to be used for this system should be on a minimum 32 bit based. Also, this system is usable for all operating systems.	
 ### 3.1.3  Software Interfaces 
@@ -98,7 +98,7 @@ The system flow diagram of the machine learning model that will work for price d
 
 **Diagram:**
 
-![Figure 2 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Untitled%20Diagram%20(13).jpg?raw=true)
+![Figure 2 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS_UC1.png)
 
 Figure 2. Profile Management Use case 
  
@@ -140,7 +140,7 @@ According to the researches in the literature, Airbnb price determinants vary co
 
 
 ## Initial Step-by-Step Description:
-* Host should select their house type. There are three options for this, entire house, entire apartment, and room.
+* Host should select their house type. There are three options for this, an entire house, an entire apartment, and a room.
 * If the Host selects the room, They should choose their room type. The room which is selected can be a shared room or private room.
 * The Host should select the neighborhood of the house. Options that are listed here will be include string values which are neighborhoods in İstanbul.
 * The Host should select the number of bathrooms in the house. Options that are listed will be integer values.
