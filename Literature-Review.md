@@ -1,5 +1,5 @@
 # Abstract
-Airbnb is a worldwide house and property rental platform that provides short-term accommodation services to those who prefer houses to hotels. Airbnb is getting more popular day by day. The platform puts the responsibility of determining the price of the hosts. However, the prices are not determined randomly. Many features such as location, availability of public transportation, size of the rented house, the existence of shopping areas in the neighborhood and many more play a role in determining the price. In this project, the real data from the official site of Airbnb will be used to determine which attributes are the most decisive ones in determining the price. The model to be developed with this project is to provide an auxiliary service for homeowners to estimate the prices more accurately. To work more efficiently within the scope of this project, we are conducting extensive searches and investigations on machine learning, deep learning, and data mining, which are the applications of artificial intelligence.
+Airbnb is a worldwide house and property rental platform that provides short-term accommodation services to those who prefer houses to hotels. Airbnb is getting more popular day by day. The platform puts the responsibility of determining the price of the hosts. However, the prices are not determined randomly. As a matter of fact, many features such as house type, room type, number of bedrooms/bathrooms, neighborhood, etc a role in determining the price. In this project, the real data from the official site of Airbnb will be used to determine which attributes are the most decisive ones in determining the price. The model to be developed with this project is to provide an auxiliary service for homeowners to estimate the prices more accurately. To work more efficiently within the scope of this project, we are conducting extensive searches and investigations on machine learning, deep learning, and data mining, which are the applications of artificial intelligence.
 
 Keywords: Airbnb, determining the price, machine learning, deep learning, data mining, artificial intelligence
 
@@ -11,24 +11,26 @@ Keywords: Airbnb, determining the price, machine learning, deep learning, data m
 
 # Öz
 
-Airbnb, evi otele tercih edenlere kısa süreli konaklama hizmetleri sunan dünya çapında bir ev ve mülk kiralama platformudur. Airbnb gün geçtikçe daha popüler hale geliyor.Platform, ev sahiplerinin fiyatını belirleme sorumluluğunu üstlenir. Ancak fiyatlar tesadüfi olarak belirlenmez, aslında fiyatın belirlenmesinde konum, toplu taşıma kullanılabilirliği, kiralanan evin büyüklüğü, mahallede alışveriş alanlarının varlığı ve daha birçoğu gibi birçok özellik rol oynamaktadır. Bu projede Airbnb'nin resmi sitesinden alınan gerçek veriler, fiyatın belirlenmesinde hangi özelliklerin en belirleyici olduğunun belirlenmesinde kullanılacak. Bu proje ile geliştirilecek model, ev sahiplerinin tahmin etmeleri için yardımcı bir hizmet sağlamaktır. daha doğru fiyatlar. Bu proje kapsamında daha verimli çalışabilmek için yapay zekanın uygulamaları olan makine öğrenmesi, derin öğrenme ve veri madenciliği konularında kapsamlı araştırmalar ve araştırmalar yapıyoruz.
+Airbnb, evi otele tercih edenlere kısa süreli konaklama hizmetleri sunan dünya çapında bir ev ve mülk kiralama platformudur. Airbnb gün geçtikçe daha popüler hale geliyor.Platform, ev sahiplerinin fiyatını belirleme sorumluluğunu üstlenir. Ancak fiyatlar tesadüfi olarak belirlenmez, fiyatın belirlenmesinde ev tipi, oda tipi, yatak odası/banyo sayısı, ilçe gibi birçok özellik rol oynamaktadır. Bu projede Airbnb'nin resmi sitesinden alınan gerçek veriler, fiyatın belirlenmesinde hangi özelliklerin en belirleyici olduğunun belirlenmesinde kullanılacak. Bu proje ile geliştirilecek model, ev sahiplerinin tahmin etmeleri için yardımcı bir hizmet sağlamaktır. daha doğru fiyatlar. Bu proje kapsamında daha verimli çalışabilmek için yapay zekanın uygulamaları olan makine öğrenmesi, derin öğrenme ve veri madenciliği konularında kapsamlı araştırmalar ve araştırmalar yapıyoruz.
 
 Anahtar Kelimeler: airbnb , fiyat belirleme , makine öğrenmesi , derin öğrenme , veri madenciliği , yapay zeka
 
 # 1.Introduction
 
-In recent years, people prefer to use platforms such as Airbnb, which determine the price according to the characteristics of the place they will stay, instead of fixed and generally high-priced hotels during their touristic trips and holidays. Although hosts can compare prices manually with other houses and they can determine a price for their house but this is not a healthy method. To get a more accurate result when determining the price, a prediction algorithm should be established according to the characteristics of the house. Features such as distance to public transportation (eg bus stops, subway), distance from the city center, detached house/apartment/room, if it is a room, it can be shared with another person or not are determined for more accurate price prediction. This article aims to develop an accurate price development model using machine learning, deep learning so that hosts can more easily price according to the features above.
+In recent years, people prefer to use platforms such as Airbnb, which determine the price according to the characteristics of the place they will stay, instead of fixed and generally high-priced hotels during their touristic trips and holidays. Although hosts can compare prices manually with other houses and they can determine a price for their house but this is not a healthy method. To get a more accurate result when determining the price, a prediction algorithm should be established according to the characteristics of the house. Features such as the number of bedrooms, the number of bathrooms, neighborhood, house type (detached house/apartment/room), if it is a room, it can be shared with another person or not are determined for more accurate price prediction. This article aims to develop an accurate price development model using machine learning, deep learning so that hosts can more easily price according to the features above.
 Throughout this article, we analyzed the previous projects that have been worked on, the methods and algorithms used by these projects, and their correct working percentages, and we decided that regression was the best model for us.
 
 # 2.Related Work
- In December 2018, V. Raul Perez-Sanchez and his team published an article about this subject. In their paper, they adopt a hedonic price model that is often used in market studies of heterogeneous goods. Their method is used for determining and quantifying the relation between Airbnb accommodation attributes and price. To estimate how these properties affect the price, the model is estimated using ordinary least squares-OLS, which adopts the known method of consecutive steps to select variables [1].
+ In December 2018, V. Raul Perez-Sanchez and his team published an article about this subject. In their paper, they adopt a hedonic price model, thanks to this model, they determine the relation between Airbnb accommodation attributes and price. The model uses OLS to estimate the relationship between features and pricing [1].
+
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-1.png)
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-2.png)
 
-QRM allows modeling different conditional quantities of the dependent variable by overcoming the limitations of OLS models.
-QRM can be defined using a multiple linear regression model:
+QRM overcomes some of the limitations of the OLS model, allowing the modeling of different sizes of the dependent variable.
+QRM can be explained as follows:[1]
+
 
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-3.png)
@@ -61,25 +63,24 @@ As a result of the application of this model, it has been observed that the scal
 ## 3.1 Dataset
  
  
- A dataset is a collection of data. In the case of tabular data, a dataset corresponds to one or more database tables. Each column has a certain variable and each row has a specific record. We chose to use Kaggle datasets [referans] for Airbnb listings in Istanbul. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment. The Istanbul dataset contains a total of 15495 listings. We split the dataset into train: test with a ratio of 7:3 for the dataset. Our dataset contains 16 columns.
+ A dataset is a structure that holds more than one data information in it. The data contained in the dataset are taken from one or more databases. Each column in the table reflects the name of a data variable and each row reflects the data of that variable. In our project, we chose to use data sets for Airbnb listings in Istanbul. insideairbnb.com maintains datasets for users to access Airbnb data collectively. Airbnb data of each city is available on the site. We split the Istanbul dataset into trains: test at a ratio of 7: 3 for the dataset.
 
 ## 3.2 Features
  
  
 Features are the main factor for price prediction. It should be informative to the user and relevant to the price. Because of that, we selected our features based on the important requirements for a guest. . For the host to get the most accurate price estimation, we determined the following features according to the guest needs:
 
-* public transport: transportation is the most important problem for guests. Being close to the stop is an item that increases the price.
+* House type: Determining the type of house for pricing is the main step. Whether the house is an apartment, detached or room type changes the pricing.
  
- 
-* city ​​center: Being close to the city center means being close to shopping malls and cafes. These are an interesting criterion for a tourist.
+* Room type: After choosing the home type, the user should also indicate whether the room is shared or not, if it is a home-type room, this criterion also affects the price.
 
-* hospital: health is the most important element in everyone's life. Proximity to the hospital in an emergency is a price-increasing criterion for a guest.
+* Neighborhood: Which neighborhood the house is located in is also an important factor. For example, the rental price of a house in Beşiktaş would be higher than Avcılar.
 
-* market: food is one of the most necessities of daily life and a guest wants easy access to the market. Therefore, being close to the market is one of the price increasing features.
+* Number of bedrooms: The number of bedrooms in the house should also be specified. A large number of bedrooms is a factor that increases the price.
 
-* house type: pricing must be made separately for each of detached house, apartment, or room.
+* Number of bathrooms: The number of bathrooms in the home is also an important factor in price determination. More than one bathroom increases the price.
 
-* room type: if the guest is staying in a room, whether there is another guest in that room is also important for the price estimation.
+* Extra features: The features here will be extracted from the dataset with machine learning algorithms and will be determined later.
 
 #  4.Models and Algorithms
 
@@ -90,7 +91,7 @@ The regression model focuses on one dependent and more than one independent vari
 We can easily use Classification and Regression models for a price determinant system. Algorithms we can use depending on these methods:
 
  ## 4.1 Naive Bayes Algorithms
- The Naive Bayes algorithm is one of the most popular algorithms in machine learning. Its logic is based on Bayes' theory. The algorithm's attributes are independent and easy to implement. Big data entries can be scaled more easily in this algorithm.
+The Naive Bayes algorithm is one of the most efficient and most used algorithms in machine learning studies. Its logic is based on Bayes' theory. The algorithm's attributes are independent and easy to implement. Big data entries can be scaled more easily in this algorithm.
 
 ## 4.2 Logistic Regression Algorithm
 The logistic Regression algorithm is a very useful algorithm to understand the effect of multiple inputs on a single output. It focuses on binary classification. If the problem is multi-categorized, sequential logistic regression is applied. It is especially used in problems such as purchasing and credit analysis.
