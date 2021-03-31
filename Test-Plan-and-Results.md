@@ -185,7 +185,7 @@ Here list all the related test cases for this feature
  | Cleanup        | No cleanup function |
 
 ## 7.6 EP.SP
- | TC_ID          | EP:SP            |
+ | TC_ID          | EP.SP            |
  | ------------- | --------------------------------------- |
  | Purpose  | See estimated price  |
  |  Requirements  |6.2 | 
