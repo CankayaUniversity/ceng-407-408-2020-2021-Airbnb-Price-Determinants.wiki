@@ -17,11 +17,11 @@
   This document is for testing the working product of Airbnb Price Determinants application functionality.
 Detailed explanations for these tests will be shared in the following sections of the document. These
 sections are generally as follows:
-⮚ Features To Be Tested
-⮚ Features Not To Be Tested
-⮚ Item Pass/Fail Criteria
-⮚ Test Design Specifications
-⮚ Detailed Test Cases
+* Features To Be Tested
+* Features Not To Be Tested
+* Item Pass/Fail Criteria
+* Test Design Specifications
+* Detailed Test Cases
 
 
 ## 1.3 Scope
@@ -54,8 +54,8 @@ section.
 There is no need for detailed testing of sections other than the price determination page in the application.
 Because these pages do not directly affect pricing, they only provide the general flow of the platform.
 These sections are as follows:
-⮚ Home Page
-⮚ About Us
+* Home Page
+* About Us
 
 
 
