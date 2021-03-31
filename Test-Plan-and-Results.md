@@ -68,16 +68,17 @@ will be passed successfully. But if this does not work according to SRS and SDD,
 ## 4.1 Exit Criteria
 The conditions required for the platform to be considered successful or unsuccessful during the test phase
 will be as follows:
-⮚ 100% of test scenarios must be executed
-⮚ Must pass 95% of test scenarios
-⮚ All High and Medium Priority test cases are deemed passed
-⮚ All low priority test cases are deemed unsuccessful
+* 100% of test scenarios must be executed
+* Must pass 95% of test scenarios
+* All High and Medium Priority test cases are deemed passed
+* All low priority test cases are deemed unsuccessful
 
 
 
 
 # 5.	REFERENCES
 [1] CENG407_202002_SRS_V1.0, November 05, 2020
+
 [2] CENG407_202002_SDD_V1.0, December 25, 2020
 
 
