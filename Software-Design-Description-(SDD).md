@@ -49,7 +49,7 @@
 ## 2.2	Tools Used
 
    The data required for this web platform will be extracted from Airbnb's official site. This data will be processed with Python. Anaconda source will 
- be used for this. In addition, PHP will be used for the web part and MSSQL will be used for the database.
+ be used for this. In addition, Flask which is the web framework of Python will be used for the web part.
 
 
 ## 2.3  Constraints
