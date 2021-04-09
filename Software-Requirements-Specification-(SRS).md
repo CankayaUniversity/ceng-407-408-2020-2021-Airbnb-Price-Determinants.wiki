@@ -16,8 +16,6 @@
 | Name  | Description |
 | ------------- | ------------- | 
 | Host | People sharing their home on the Airbnb platform |
-| MSSQL | Microsoft SQL Server |
-| Php | Hypertext Preprocessor |
 
 
 ## 1.4  Overview of the Document
@@ -78,7 +76,7 @@ This system will be able to work actively on all platforms with python 3.6 insta
 ### 3.1.2  Hardware Interfaces 
 The computer to be used for this system should be on a minimum 32 bit based. Also, this system is usable for all operating systems.	
 ### 3.1.3  Software Interfaces 
-The computer to be used for this system must contain Anaconda for Python and MSSQL.	
+The computer to be used for this system must contain Anaconda for Python and Visual Studio Code.	
 ### 3.1.4  Communication Interfaces 
 Internet connection is required to operate the system.	
 ## 3.2	Functional Requirements
@@ -159,7 +157,7 @@ In addition to the Constraints section, This platform can be used by all web bro
 
 ## 3.5  Software System Attributes
 ## 3.5.1 Portability
-Data for this web application will be pulled from Airbnb via Python. The Anaconda resource containing IDEs that will allow us to easily develop Python will be used. Also, PHP and MSSQL will be used for the web development part.    
+Data for this web application will be pulled from Airbnb via Python. The Anaconda resource containing IDEs that will allow us to easily develop Python will be used. Also, Flask will be used for the web development part.    
 
 ## 3.5.2 Maintainability
 Since Airbnb is a platform that is constantly open to new data entry, the data that this application will use is updated depending on the data on Airbnb. There will be no change in the interface of the platform that will fundamentally affect the flow of the project, but the data used for price determination in the background should constantly change.
@@ -179,9 +177,7 @@ The criteria used by the system for the price determinant are sufficient for now
 * [2] IEEE Recommended Practice for Software Design Descriptions
 * [3] IEEE Recommended Practice for Software Requirements Specifications
 * [4] IEEE Standard for Software Project Management Plans
-* [5] https://www.php.net/
-* [6] https://www.microsoft.com/tr-tr/sql-server/sql-server-2019
-* [7] https://www.draw.io
+* [5] https://www.draw.io
 
 
 ----
