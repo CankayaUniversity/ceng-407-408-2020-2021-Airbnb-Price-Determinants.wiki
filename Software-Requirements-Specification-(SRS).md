@@ -81,7 +81,7 @@ The computer to be used for this system must contain Anaconda for Python and Vis
 Internet connection is required to operate the system.	
 ## 3.2	Functional Requirements
 
-![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Figure1_system_flow_diagram.png)
+![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS/Figure1_system_flow_diagram.png)
 
 Figure 1. System Flow Diagram
 
@@ -96,7 +96,7 @@ The system flow diagram of the machine learning model that will work for price d
 
 **Diagram:**
 
-![Figure 2 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS_UC1.png)
+![Figure 2 Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS/SRS_UC1.png)
 
 Figure 2. Profile Management Use case 
  
@@ -125,7 +125,7 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 
 **Diagram:**
  
-![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SrsHostUCD.png)
+![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS/SrsHostUCD.png)
 
 Figure 3. Host Use Case
 
