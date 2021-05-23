@@ -125,7 +125,7 @@ The Profile Management Diagram describes the basic operations for Host and Admin
 
 **Diagram:**
  
-![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS/SrsHostUCD.png)
+![Figure 3 Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SRS/SrsUCD2.png)
 
 Figure 3. Host Use Case
 
