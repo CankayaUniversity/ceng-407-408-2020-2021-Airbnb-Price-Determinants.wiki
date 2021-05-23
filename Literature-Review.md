@@ -24,7 +24,7 @@ Throughout this article, we analyzed the previous projects that have been worked
  In December 2018, V. Raul Perez-Sanchez and his team published an article about this subject. In their paper, they adopt a hedonic price model, thanks to this model, they determine the relation between Airbnb accommodation attributes and price. The model uses OLS to estimate the relationship between features and pricing [1].
 
 
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-1.png)
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/407-1.png)
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-2.png)
 
