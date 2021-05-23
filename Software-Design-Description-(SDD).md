@@ -78,7 +78,7 @@
  access the value corresponding to the price up to date. The representation of the software architecture is as follows:
 
 
-![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/software_arch_figure.png)
+![Figure 1 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/software_arch_figure.png)
 
 Figure 1. Software Architecture of Platform
 
@@ -90,7 +90,7 @@ Figure 1. Software Architecture of Platform
    In short, although there is no restriction in the user-side, the access to the server-side is limited to the admin type user.
 
 
- ![Figure 2 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/hardware_arch_figure.png)
+ ![Figure 2 System Flow Diagram](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/hardware_arch_figure.png)
 
  Figure 2. Hardware Architecture of Platform
 
@@ -115,7 +115,7 @@ Figure 1. Software Architecture of Platform
 
 ## 5.1   Home Page
 
-![Figure 3 Home Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/home_page.png)
+![Figure 3 Home Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/home_page.png)
 
  Figure 3. Home Page
 
@@ -123,7 +123,7 @@ Figure 1. Software Architecture of Platform
 
   When the Airbnb Price Determination platform is opened, this page is accessed when the _About Us_ button is clicked on the main page. 
  
-![Figure 4 About Us Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/about_us_page.png)
+![Figure 4 About Us Page](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/about_us_page.png)
 
  Figure 4. About Us Page
 
@@ -132,11 +132,11 @@ Figure 1. Software Architecture of Platform
   When the Airbnb Price Determination platform is opened, this page is accessed when the _Price Determination_ button on the main page is clicked. 
   On this page, there are features that will determine the price. The user must fill in these features according to the property to be placed on Airbnb. Features such as house type, room type, neighborhood, number of bathrooms and bedrooms are general price determination criteria for Airbnb. However, there will be additions according to the features that will appear as a result of the model to be used in the section specified as extra features. 
   
-![Figure 5  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/price_determination_first.png)
+![Figure 5  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/price_determination_first.png)
 
  Figure 5. Price Determination Page
 
-![Figure 6  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/price_determination_second.png)
+![Figure 6  Price Determination Page ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/price_determination_second.png)
 
  Figure 6. Price Determination Page
 
@@ -144,7 +144,7 @@ Figure 1. Software Architecture of Platform
 
   After the features on the Price Determination page are filled, the estimated price value will appear on this page by clicking the _See Price_ button. 
 
- ![Figure 7 See The Price  ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/see_the_price.png)
+ ![Figure 7 See The Price  ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/see_the_price.png)
  
  Figure 7. See The Price
 
@@ -152,7 +152,7 @@ Figure 1. Software Architecture of Platform
 
 ## 6.1   Use Cases
 
-![Figure 8  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_profil_management_use_case.png)
+![Figure 8  Profile Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/sdd_profil_management_use_case.png)
 
  Figure 8. Profile Management Use Case
 
@@ -176,7 +176,7 @@ _Table 2: Actions for Host User Type_
  | Host   | Start      | Indicates access to the platform                                                                 |
  |        | Exit       | Indicates leaving the platform                                                                   |
 
-![Figure 9  Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_host_use_case.png)
+![Figure 9  Host Use Case](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/sdd_host_use_case.png)
 
  Figure 9. Host Use Case
 
@@ -195,7 +195,7 @@ _Table 3:  Explanation of Host Use Case_
 
   In this section, the actions that the host user can do are specified using the diagram. Accordingly, the host must first access the platform, then open the price determination page on the platform and select the features in the appropriate way. Finally, when you click the see price button, it should be able to access the estimated price. 
 
-![Figure 10   Sequence Diagram of Airbnb Price Determination Platform ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/sdd_sequence_diagram.png)
+![Figure 10   Sequence Diagram of Airbnb Price Determination Platform ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/sdd_sequence_diagram.png)
 
  Figure 10. Sequence Diagram of Airbnb Price Determination Platform
 
@@ -203,7 +203,7 @@ _Table 3:  Explanation of Host Use Case_
 
 ## 7.1   ER Diagram
 
-![Figure 11   ER Diagram ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/ER_diagram.png)
+![Figure 11   ER Diagram ](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/SDD/ER_diagram.png)
 
  Figure 11. ER Diagram
 
