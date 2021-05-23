@@ -26,18 +26,18 @@ Throughout this article, we analyzed the previous projects that have been worked
 
 ![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/407-1.png)
 
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-2.png)
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/407-2.png)
 
 QRM overcomes some of the limitations of the OLS model, allowing the modeling of different sizes of the dependent variable.
 QRM can be explained as follows:[1]
 
 
 
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-3.png)
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/407-3.png)
 
 
 
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/407-4.png)
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/407-4.png)
 
 
 
@@ -45,11 +45,11 @@ Studies based on the hedonic regression model in 2019 examined pricing determina
 For Airbnb pricing studies, researchers have examined past studies and defined some explanatory variables. The researchers used the semilogarithmic hedonic price model to observe the effect of these explanatory variables on the price [2].
 The hedonic price model was improved by Rosen (1974) to measure the marginal effects of the properties of a product on the price. The function is defined below:
 
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/figure.png)
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/figure.png)
 
 
 The semilog form of hedonic price function was used in the studies, which is indicated as:
-![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/figure2.png)
+![1](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/LR/figure2.png)
 
 
 As a result, it has been determined from the application of this model that some of the explanatory variables have a great effect on the price, and some do not. On the other hand, some variables on the price are expected to be clarified in future studies as their results are not reached.
