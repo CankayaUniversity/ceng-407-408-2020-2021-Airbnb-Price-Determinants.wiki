@@ -206,9 +206,9 @@ Here list all the related test cases for this feature
 | PD.ND  | H | 19.05.2021|Pass|The user can select the neighborhood.|
 | PD.BA  | H | 19.05.2021|Pass|The user can select the number of bedrooms.|
 | PD.BE | H | 19.05.2021|Pass|The user can select the number of bathrooms.|
-| EP:SP  | H | 19.05.2021|Pass|The user can see the estimated price for their house.|
+| EP.SP  | H | 19.05.2021|Pass|The user can see the estimated price for their house.|
 
-_**Table 1:**_ _Test Results Table_
+
 
 ## 8.2 Summary of Test Results:
 | Priority| Number of TCs| Executed |Passed|
@@ -218,7 +218,7 @@ _**Table 1:**_ _Test Results Table_
 | L | 0 | 0|0|
 | Total | 6 | 39|39|
 
-_**Table 2:**_ _Table of Summary of Test Results_
+
 
 We have executed test cases and 39 test cases(for every neighborhood in İstanbul) are passed. Also, 39 high-priority test cases are passed. Exit criteria are met.
 
@@ -230,6 +230,5 @@ We have executed test cases and 39 test cases(for every neighborhood in İstanbu
 | 100% of High Priority test cases passed| M | 
 | No high priority or severe bugs are left outstanding. | M |
 
-_**Table 3:**_ _Table of Summary of Test Results_ 
 
 We have executed all test cases and 100% of test cases are passed. Also, 100% of high-priority test cases are passed. Exit criteria are met.
