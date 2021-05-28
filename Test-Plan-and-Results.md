@@ -213,14 +213,14 @@ Here list all the related test cases for this feature
 ## 8.2 Summary of Test Results:
 | Priority| Number of TCs| Executed |Passed|
 | -------| ----------------|---------|----------------------- |
-| H | 6 | 39|39|
+| H | 6 | 6|6|
 | M| 0 | 0|0|
 | L | 0 | 0|0|
-| Total | 6 | 39|39|
+| Total | 6 | 6|6|
 
 
 
-We have executed test cases and 39 test cases(for every neighborhood in İstanbul) are passed. Also, 39 high-priority test cases are passed. Exit criteria are met.
+We have executed 6 test cases and 6 test cases are passed. Also, 6 high-priority test cases are passed. Exit criteria are met.
 
 ## 8.3 Summary of Test Results:
 | Criteria| Met or Not| 
