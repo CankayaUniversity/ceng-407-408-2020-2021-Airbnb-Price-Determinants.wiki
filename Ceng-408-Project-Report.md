@@ -1,1 +1,1 @@
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Project-Reports/408_project_report_202002.pdf)
+[Ceng 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Airbnb-Price-Determinants/blob/main/Project-Reports/408_project_report_202002.pdf)
