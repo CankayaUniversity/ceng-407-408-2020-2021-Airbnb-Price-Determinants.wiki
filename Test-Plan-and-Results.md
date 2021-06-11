@@ -94,15 +94,15 @@ Test design specifications for the sections specified in Features To Be Tested w
 ## 6.1.1.1 House Type (PD.HT)
 With this subfeature, the users can select that the room where they will welcome their guests is the entire house or the entire apartment to get the estimated
 price.
-## 6.1.1.1.1 Room Type (PD.HT.RT)
+## 6.1.1.2 Room Type (PD.HT.RT)
 With this subfeature, the users select whether the room to accommodate their guests is a shared room or a private room to get the estimated price.
-## 6.1.1.2 Neighborhood (PD.ND)
+## 6.1.1.3 Neighborhood (PD.ND)
 With this subfeature, the user can select which neighborhood of Istanbul the house is located in to get the estimated price.
-## 6.1.1.3 Bathrooms (PD.BA)
+## 6.1.1.4 Bathrooms (PD.BA)
 With this subfeature, the users can select how many bathrooms they have in their residence to get the estimated price.
-## 6.1.1.4 Bedrooms (PD.BR)
+## 6.1.1.5 Bedrooms (PD.BR)
 With this subfeature, the users can select how many bedrooms they have in their residence to get the estimated price.
-## 6.1.1.4 Bedrooms (PD.BE)
+## 6.1.1.6 Beds (PD.BE)
 With this subfeature, the users can select how many beds they have in their residence to get the estimated price.
 
 
